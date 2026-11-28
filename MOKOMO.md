@@ -13,4 +13,4 @@ Script Creation Utilities for Persons, Places, and Events in Reality
 **To wreck a plan (the figurative verb)**
 - 台無しにする (*dainashi ni suru*, "to ruin") or 頓挫させる (*tonza saseru*, "to bring to a standstill").
 
-For a name with some One Piece flavour, スカッパー is the natural choice. Not yet checked against a nautical dictionary or by a native speaker.
+For a name with some One Piece flavour, スカッパー is the natural choice, since ship parts there are mostly loanwords in katakana. I'm confident of the meanings above, but I haven't checked them against a nautical dictionary.
